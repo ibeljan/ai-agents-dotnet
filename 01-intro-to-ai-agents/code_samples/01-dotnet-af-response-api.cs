@@ -26,7 +26,7 @@ AzureOpenAIClient client = new AzureOpenAIClient(
 var responseChatClient = client.GetResponsesClient(ai_foundry_model_id).AsIChatClient();
 #pragma warning restore OPENAI001
 
-AIAgent agent = responseChatClient.CreateAIAgent(
+AIAgent agent = responseChatClient.AsAIAgent(
     instructions: "You are good at telling jokes.",
     name: "ResponsesJoker");
 

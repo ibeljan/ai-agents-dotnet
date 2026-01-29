@@ -1,8 +1,10 @@
 #!/usr/bin/dotnet run
 
-#:package Azure.Identity@*-*
-#:package Azure.AI.OpenAI@*-*
+#:package Microsoft.Extensions.AI@*-*
+#:package Microsoft.Extensions.AI.OpenAI@*-*
 #:package Microsoft.Agents.AI.OpenAI@*-*
+#:package Azure.AI.OpenAI@*-*
+#:package Azure.Identity@*-*
 
 using System;
 using Azure.AI.OpenAI;
@@ -23,7 +25,7 @@ AzureOpenAIClient client = new AzureOpenAIClient(
 
 var chatCompletionClient = client.GetChatClient(ai_foundry_model_id).AsIChatClient();
 
-AIAgent agent = chatCompletionClient.CreateAIAgent(
+AIAgent agent = chatCompletionClient.AsAIAgent(
     instructions: "You are good at telling jokes.",
     name: "CompletionsJoker");
 
