@@ -1,0 +1,71 @@
+################################################################################
+# .NET / Visual Studio / Rider / Common build artifacts
+################################################################################
+
+# Build results
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# MSBuild / build logs
+*.binlog
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+*.resharper
+_ReSharper*/
+*.DotSettings.user
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+*.nupkg
+*.snupkg
+nuget.exe
+nuget.config.user
+
+# Dotnet tooling
+.dotnet/
+artifacts/
+
+# Test results / coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage*
+
+# Publish outputs
+publish/
+**/Properties/PublishProfiles/*.pubxml.user
+
+# Azure Functions (local)
+local.settings.json
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+################################################################################
+# Optional: ignore generated lock files (enable if you don't commit them)
+################################################################################
+# packages.lock.json
